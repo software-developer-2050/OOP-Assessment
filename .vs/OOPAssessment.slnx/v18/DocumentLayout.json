@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Lumens-Academy\\Assessment-1\\OOPAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1E0662-9AD4-A312-AF81-213FA03559D8}|OOPAssessment\\OOPAssessment.csproj|d:\\lumens-academy\\assessment-1\\oopassessment\\oopassessment\\class\\deliveryhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1E0662-9AD4-A312-AF81-213FA03559D8}|OOPAssessment\\OOPAssessment.csproj|solutionrelative:oopassessment\\class\\deliveryhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1E0662-9AD4-A312-AF81-213FA03559D8}|OOPAssessment\\OOPAssessment.csproj|d:\\lumens-academy\\assessment-1\\oopassessment\\oopassessment\\class\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1E0662-9AD4-A312-AF81-213FA03559D8}|OOPAssessment\\OOPAssessment.csproj|solutionrelative:oopassessment\\class\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1E0662-9AD4-A312-AF81-213FA03559D8}|OOPAssessment\\OOPAssessment.csproj|d:\\lumens-academy\\assessment-1\\oopassessment\\oopassessment\\class\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1E0662-9AD4-A312-AF81-213FA03559D8}|OOPAssessment\\OOPAssessment.csproj|solutionrelative:oopassessment\\class\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeliveryHub.cs",
+              "DocumentMoniker": "D:\\Lumens-Academy\\Assessment-1\\OOPAssessment\\OOPAssessment\\Class\\DeliveryHub.cs",
+              "RelativeDocumentMoniker": "OOPAssessment\\Class\\DeliveryHub.cs",
+              "ToolTip": "D:\\Lumens-Academy\\Assessment-1\\OOPAssessment\\OOPAssessment\\Class\\DeliveryHub.cs",
+              "RelativeToolTip": "OOPAssessment\\Class\\DeliveryHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:51:26.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "D:\\Lumens-Academy\\Assessment-1\\OOPAssessment\\OOPAssessment\\Class\\Invoice.cs",
+              "RelativeDocumentMoniker": "OOPAssessment\\Class\\Invoice.cs",
+              "ToolTip": "D:\\Lumens-Academy\\Assessment-1\\OOPAssessment\\OOPAssessment\\Class\\Invoice.cs",
+              "RelativeToolTip": "OOPAssessment\\Class\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:50:17.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "D:\\Lumens-Academy\\Assessment-1\\OOPAssessment\\OOPAssessment\\Class\\Shipment.cs",
+              "RelativeDocumentMoniker": "OOPAssessment\\Class\\Shipment.cs",
+              "ToolTip": "D:\\Lumens-Academy\\Assessment-1\\OOPAssessment\\OOPAssessment\\Class\\Shipment.cs",
+              "RelativeToolTip": "OOPAssessment\\Class\\Shipment.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAcwH4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:45:40.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

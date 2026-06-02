@@ -1,0 +1,14 @@
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\bin\Debug\net10.0\OOPAssessment.exe
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\bin\Debug\net10.0\OOPAssessment.deps.json
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\bin\Debug\net10.0\OOPAssessment.runtimeconfig.json
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\bin\Debug\net10.0\OOPAssessment.dll
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\bin\Debug\net10.0\OOPAssessment.pdb
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\OOPAssessment.GeneratedMSBuildEditorConfig.editorconfig
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\OOPAssessment.AssemblyInfoInputs.cache
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\OOPAssessment.AssemblyInfo.cs
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\OOPAssessment.csproj.CoreCompileInputs.cache
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\OOPAssessment.dll
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\refint\OOPAssessment.dll
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\OOPAssessment.pdb
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\OOPAssessment.genruntimeconfig.cache
+D:\Lumens-Academy\Assessment-1\OOPAssessment\OOPAssessment\obj\Debug\net10.0\ref\OOPAssessment.dll
